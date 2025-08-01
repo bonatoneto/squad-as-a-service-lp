@@ -14,7 +14,7 @@ export const Card = ({ image, title, description }: CardContentType) => {
         alt={title}
         width={856}
         height={346}
-        className="rounded-2xl md:rounded-3xl h-48 md:h-[346px]"
+        className="rounded-2xl md:rounded-3xl h-48 md:h-[346px] object-cover object-center"
       />
       <div className="font-space-grotesk mt-6 md:px-10 flex flex-col gap-4 font-light pb-16">
         <h3 className="text-2xl md:text-4xl leading-8 font-medium text-beige">{title}</h3>
