@@ -54,25 +54,25 @@ export const CardsListText: TextType[] = [
     icon: "/images/card-1.png",
     title: "Você explica seu desafio",
     description:
-      "Configuramos o Google Tag Manager, pixels de rastreamento, scripts de monitoramento de chamadas e vinculamos todas as métricas ao seu painel de análise. Com nossa abordagem completa, você garante um rastreamento eficaz de dados essenciais para otimizar suas estratégias digitais.",
+      "Tudo começa aqui. Você compartilha sua visão, e nosso time de especialistas traduz seu desafio em um diagnóstico preciso, identificando a estratégia e a composição exata do Squad para acelerar seu crescimento.",
   },
   {
     icon: "/images/card-2.png",
     title: "Selecionamos e montamos o squad ideal",
     description:
-      "Realizamos uma pesquisa aprofundada de palavras-chave usando o robusto banco de dados do Ahrefs, identificando o que seus clientes pesquisam e onde. Desenvolvemos conteúdos estratégicos que colocam sua marca diretamente à frente do público-alvo.",
+      "Analisamos seu desafio e reunimos especialistas em design, desenvolvimento e marketing, criando o squad perfeito para as exigências do seu projeto. Zero improviso, 100% alinhado ao seu objetivo.",
   },
   {
     icon: "/images/card-3.png",
     title: "Tudo operacional em semanas",
     description:
-      "Nossa equipe de redatores especializados cobre até mesmo os nichos mais complexos. Produzimos conteúdos ricos, otimizados com palavras-chave, acompanhados por gráficos ou fotografias de alta qualidade. Também oferecemos serviço de fotografia personalizada, se necessário, para garantir que seu conteúdo se destaque.",
+      "Seu squad entra em ação em semanas. Fazemos um onboarding ágil e já criamos a primeira sprint para que seu projeto avance desde o início, sem tempo perdido",
   },
   {
     icon: "/images/card-4.png",
     title: "Foco total em entregar resultado para seu negócio",
     description:
-      "Tráfego sem conversão é desperdício de potencial. Mesmo a melhor estratégia de SEO precisa de páginas bem otimizadas para conversão. Criamos landing pages premiadas que geraram milhões em vendas para nossos clientes. Nossa equipe de design e desenvolvimento trabalha em sinergia para criar páginas de alta performance e funis de vendas eficazes.",
+      "Não entregamos só tarefas, entregamos valor para o seu negócio. Cada sprint é pensada para gerar impacto e aproximar seus objetivos dos resultados",
   },
 ];
 

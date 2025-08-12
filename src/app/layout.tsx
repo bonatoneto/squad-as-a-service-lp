@@ -5,11 +5,11 @@ import "./globals.css";
 import { blaakBlack, sora, spaceGrotesk } from "../font";
 
 export const metadata: Metadata = {
-  title: "MUDAR NOME!! SEO Especializada | SEO para Empresas",
+  title: "Squad-as-a-Service: Times Completos de Tecnologia e Marketing Sob Demanda",
   description:
-    "A Obra é uma agência digital especializada em SEO para empresas. Aumente sua visibilidade online com estratégias personalizadas que geram resultados reais. Descubra como podemos transformar sua presença digital!",
+    "Elimine a escassez de talentos com Squad-as-a-Service. Tenha um time completo de design, desenvolvimento e marketing em semanas, garantindo agilidade e resultados.",
   alternates: {
-    canonical: "https://seo.obra.ag/",
+    canonical: "https://times.obra.ag/",
   },
   icons: {
     icon: [

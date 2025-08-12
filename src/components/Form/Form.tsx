@@ -28,7 +28,7 @@ export default function Form() {
     const formData = methods.getValues();
 
     try {
-      await axios.post("https://webhook-n8n.obra.ag/webhook/seo-obra", formData, {
+      await axios.post("https://webhook-n8n.obra.ag/webhook/squad-is-service", formData, {
         headers: {
           "Content-Type": "application/json",
         },

@@ -23,6 +23,9 @@ export default function FormStep9({ currentStep, toggleStep }: FormStepProps) {
     "SEO",
     "Desenvolvimento",
     "Performance",
+    "Design (UX,UI)",
+    "Gerenciamento de produto",
+    "Growht",
     "Outro",
   ];
 
